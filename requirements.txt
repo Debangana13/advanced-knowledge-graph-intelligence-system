@@ -1,0 +1,22 @@
+# Core App
+chainlit
+python-dotenv
+pandas
+numpy
+
+# AI & Logic
+langchain
+langchain-community
+langchain-core
+langchain-groq
+langchain-huggingface
+sentence-transformers
+spacy
+
+# Database & Vector Store
+neo4j
+faiss-cpu
+pypdf
+
+# Fix for potential dependency issues
+protobuf
